@@ -1,1 +1,1 @@
-# tools-school
+# tools-for-school
